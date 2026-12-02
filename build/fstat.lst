@@ -1,0 +1,336 @@
+GAS LISTING C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s 			page 1
+
+
+   1              		.file	"fstat.c"
+   2              		.option nopic
+   3              		.attribute arch, "rv32i2p0_m2p0_a2p0_c2p0"
+   4              		.attribute unaligned_access, 0
+   5              		.attribute stack_align, 16
+   6              		.text
+   7              	.Ltext0:
+   8              		.cfi_sections	.debug_frame
+   9              		.section	.text._fstat,"ax",@progbits
+  10              		.align	1
+  11              		.globl	_fstat
+  13              	_fstat:
+  14              	.LFB1:
+  15              		.file 1 "./../../firmware/RISCV/stubs/fstat.c"
+   1:./../../firmware/RISCV/stubs/fstat.c **** /* See LICENSE of license details. */
+   2:./../../firmware/RISCV/stubs/fstat.c **** 
+   3:./../../firmware/RISCV/stubs/fstat.c **** #include <errno.h>
+   4:./../../firmware/RISCV/stubs/fstat.c **** #include <unistd.h>
+   5:./../../firmware/RISCV/stubs/fstat.c **** #include <sys/stat.h>
+   6:./../../firmware/RISCV/stubs/fstat.c **** #include "stub.h"
+   7:./../../firmware/RISCV/stubs/fstat.c **** 
+   8:./../../firmware/RISCV/stubs/fstat.c **** int _fstat(int fd, struct stat* st)
+   9:./../../firmware/RISCV/stubs/fstat.c **** {
+  16              		.loc 1 9 1
+  17              		.cfi_startproc
+  18              	.LVL0:
+  10:./../../firmware/RISCV/stubs/fstat.c ****   if (isatty(fd)) {
+  19              		.loc 1 10 3
+   9:./../../firmware/RISCV/stubs/fstat.c ****   if (isatty(fd)) {
+  20              		.loc 1 9 1 is_stmt 0
+  21 0000 0111     		addi	sp,sp,-32
+  22              	.LCFI0:
+  23              		.cfi_def_cfa_offset 32
+  24 0002 06CE     		sw	ra,28(sp)
+  25              		.cfi_offset 1, -4
+   9:./../../firmware/RISCV/stubs/fstat.c ****   if (isatty(fd)) {
+  26              		.loc 1 9 1
+  27 0004 2EC6     		sw	a1,12(sp)
+  28              		.loc 1 10 7
+  29 0006 97000000 		call	isatty
+  29      E7800000 
+  30              	.LVL1:
+  31              		.loc 1 10 6
+  32 000e 01C9     		beq	a0,zero,.L3
+  11:./../../firmware/RISCV/stubs/fstat.c ****     st->st_mode = S_IFCHR;
+  33              		.loc 1 11 5 is_stmt 1
+  34              		.loc 1 11 17 is_stmt 0
+  35 0010 B245     		lw	a1,12(sp)
+  36 0012 8967     		li	a5,8192
+  12:./../../firmware/RISCV/stubs/fstat.c ****     return 0;
+  37              		.loc 1 12 12
+  38 0014 0145     		li	a0,0
+  11:./../../firmware/RISCV/stubs/fstat.c ****     st->st_mode = S_IFCHR;
+  39              		.loc 1 11 17
+  40 0016 DCC1     		sw	a5,4(a1)
+  41              		.loc 1 12 5 is_stmt 1
+  42              	.L1:
+GAS LISTING C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s 			page 2
+
+
+  13:./../../firmware/RISCV/stubs/fstat.c ****   }
+  14:./../../firmware/RISCV/stubs/fstat.c **** 
+  15:./../../firmware/RISCV/stubs/fstat.c ****   return _stub(EBADF);
+  16:./../../firmware/RISCV/stubs/fstat.c **** }
+  43              		.loc 1 16 1 is_stmt 0
+  44 0018 F240     		lw	ra,28(sp)
+  45              		.cfi_remember_state
+  46              		.cfi_restore 1
+  47 001a 0561     		addi	sp,sp,32
+  48              	.LCFI1:
+  49              		.cfi_def_cfa_offset 0
+  50              	.LVL2:
+  51 001c 8280     		jr	ra
+  52              	.LVL3:
+  53              	.L3:
+  54              	.LCFI2:
+  55              		.cfi_restore_state
+  15:./../../firmware/RISCV/stubs/fstat.c **** }
+  56              		.loc 1 15 10
+  57 001e 7D55     		li	a0,-1
+  58 0020 E5BF     		j	.L1
+  59              		.cfi_endproc
+  60              	.LFE1:
+  62              		.text
+  63              	.Letext0:
+  64              		.file 2 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\lib\\gcc\\riscv
+  65              		.file 3 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  66              		.file 4 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  67              		.file 5 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  68              		.file 6 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  69              		.file 7 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  70              		.file 8 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  71              		.file 9 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknown
+  72              		.file 10 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknow
+  73              		.file 11 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknow
+  74              		.file 12 "c:\\users\\tim\\documents\\mikrodata\\toolchain-gd32v-v202-win\\compiler\\riscv64-unknow
+  75              		.file 13 "./../../firmware/RISCV/stubs/stub.h"
+GAS LISTING C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s 			page 3
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 fstat.c
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:13     .text._fstat:0000000000000000 _fstat
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:17     .text._fstat:0000000000000000 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:19     .text._fstat:0000000000000000 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:20     .text._fstat:0000000000000000 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:21     .text._fstat:0000000000000000 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:23     .text._fstat:0000000000000002 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:25     .text._fstat:0000000000000004 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:27     .text._fstat:0000000000000004 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:29     .text._fstat:0000000000000006 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:32     .text._fstat:000000000000000e .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:34     .text._fstat:0000000000000010 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:35     .text._fstat:0000000000000010 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:38     .text._fstat:0000000000000014 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:40     .text._fstat:0000000000000016 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:43     .text._fstat:0000000000000018 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:44     .text._fstat:0000000000000018 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:45     .text._fstat:000000000000001a .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:46     .text._fstat:000000000000001a .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:49     .text._fstat:000000000000001c .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:55     .text._fstat:000000000000001e .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:57     .text._fstat:000000000000001e .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:59     .text._fstat:0000000000000022 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:62     .text._fstat:0000000000000022 .L0 
+                     .debug_frame:0000000000000000 .L0 
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:53     .text._fstat:000000000000001e .L3
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:42     .text._fstat:0000000000000018 .L1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:1932   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2842   .debug_str:00000000000005b9 .LASF170
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2736   .debug_str:00000000000003c3 .LASF171
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2578   .debug_str:00000000000000ac .LASF172
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2536   .debug_ranges:0000000000000000 .Ldebug_ranges0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2542   .debug_line:0000000000000000 .Ldebug_line0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2674   .debug_str:00000000000002b1 .LASF0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2696   .debug_str:0000000000000310 .LASF1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2596   .debug_str:000000000000014d .LASF2
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2730   .debug_str:00000000000003a9 .LASF3
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2710   .debug_str:000000000000035b .LASF8
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2598   .debug_str:000000000000015b .LASF4
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2758   .debug_str:0000000000000448 .LASF5
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2766   .debug_str:000000000000046b .LASF6
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2618   .debug_str:00000000000001b4 .LASF7
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2650   .debug_str:0000000000000247 .LASF9
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2684   .debug_str:00000000000002de .LASF10
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2572   .debug_str:0000000000000082 .LASF11
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2586   .debug_str:0000000000000119 .LASF12
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2616   .debug_str:00000000000001a9 .LASF13
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2742   .debug_str:00000000000003f9 .LASF14
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2744   .debug_str:0000000000000405 .LASF15
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2662   .debug_str:0000000000000280 .LASF16
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2834   .debug_str:0000000000000596 .LASF17
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2548   .debug_str:0000000000000014 .LASF18
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2806   .debug_str:0000000000000529 .LASF19
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2602   .debug_str:000000000000016d .LASF20
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2546   .debug_str:000000000000000c .LASF21
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2818   .debug_str:0000000000000559 .LASF22
+GAS LISTING C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s 			page 4
+
+
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2862   .debug_str:0000000000000699 .LASF23
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2706   .debug_str:000000000000034d .LASF24
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2676   .debug_str:00000000000002be .LASF25
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2810   .debug_str:0000000000000537 .LASF26
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2812   .debug_str:000000000000053f .LASF27
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2778   .debug_str:000000000000049e .LASF28
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2890   .debug_str:0000000000000716 .LASF29
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2848   .debug_str:000000000000064f .LASF30
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2754   .debug_str:000000000000042d .LASF31
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2654   .debug_str:0000000000000258 .LASF32
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2658   .debug_str:0000000000000269 .LASF37
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2836   .debug_str:000000000000059e .LASF33
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2802   .debug_str:000000000000051a .LASF34
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2652   .debug_str:0000000000000252 .LASF35
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2856   .debug_str:0000000000000684 .LASF36
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2672   .debug_str:00000000000002ac .LASF38
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2592   .debug_str:000000000000013f .LASF39
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2828   .debug_str:0000000000000580 .LASF40
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2606   .debug_str:000000000000017c .LASF41
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2894   .debug_str:0000000000000729 .LASF42
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2738   .debug_str:00000000000003e8 .LASF43
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2724   .debug_str:000000000000038f .LASF44
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2858   .debug_str:0000000000000689 .LASF45
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2768   .debug_str:0000000000000475 .LASF46
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2874   .debug_str:00000000000006ce .LASF47
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2610   .debug_str:000000000000018b .LASF48
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2644   .debug_str:0000000000000234 .LASF49
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2544   .debug_str:0000000000000000 .LASF50
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2844   .debug_str:0000000000000641 .LASF51
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2624   .debug_str:00000000000001ce .LASF52
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2740   .debug_str:00000000000003f1 .LASF53
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2794   .debug_str:00000000000004ea .LASF54
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2646   .debug_str:000000000000023c .LASF55
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2770   .debug_str:000000000000047f .LASF56
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2604   .debug_str:0000000000000176 .LASF57
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2550   .debug_str:000000000000001c .LASF58
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2780   .debug_str:00000000000004a9 .LASF59
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2622   .debug_str:00000000000001c7 .LASF60
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2686   .debug_str:00000000000002f0 .LASF61
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2576   .debug_str:00000000000000a3 .LASF62
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2612   .debug_str:0000000000000199 .LASF63
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2664   .debug_str:0000000000000288 .LASF64
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2722   .debug_str:0000000000000388 .LASF65
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2814   .debug_str:0000000000000547 .LASF66
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2878   .debug_str:00000000000006e8 .LASF67
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2600   .debug_str:0000000000000167 .LASF68
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2870   .debug_str:00000000000006c0 .LASF69
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2630   .debug_str:00000000000001e4 .LASF70
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2638   .debug_str:000000000000020d .LASF71
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2566   .debug_str:000000000000005c .LASF72
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2712   .debug_str:0000000000000362 .LASF73
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2784   .debug_str:00000000000004bb .LASF74
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2716   .debug_str:000000000000036f .LASF75
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2804   .debug_str:0000000000000522 .LASF76
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2822   .debug_str:000000000000056a .LASF77
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2626   .debug_str:00000000000001d6 .LASF78
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2678   .debug_str:00000000000002c5 .LASF79
+GAS LISTING C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s 			page 5
+
+
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2656   .debug_str:0000000000000261 .LASF80
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2792   .debug_str:00000000000004e5 .LASF81
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2558   .debug_str:0000000000000039 .LASF82
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2800   .debug_str:0000000000000501 .LASF83
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2796   .debug_str:00000000000004ef .LASF84
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2632   .debug_str:00000000000001ed .LASF85
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2798   .debug_str:00000000000004f7 .LASF86
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2704   .debug_str:0000000000000345 .LASF87
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2666   .debug_str:000000000000028e .LASF88
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2888   .debug_str:0000000000000711 .LASF89
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2750   .debug_str:0000000000000419 .LASF90
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2682   .debug_str:00000000000002d6 .LASF91
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2636   .debug_str:0000000000000205 .LASF92
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2760   .debug_str:0000000000000456 .LASF93
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2698   .debug_str:0000000000000323 .LASF94
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2866   .debug_str:00000000000006ac .LASF95
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2614   .debug_str:00000000000001a1 .LASF96
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2608   .debug_str:0000000000000186 .LASF97
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2824   .debug_str:0000000000000571 .LASF98
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2776   .debug_str:0000000000000497 .LASF99
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2860   .debug_str:0000000000000693 .LASF100
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2692   .debug_str:0000000000000303 .LASF101
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2774   .debug_str:0000000000000491 .LASF102
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2554   .debug_str:000000000000002a .LASF103
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2808   .debug_str:0000000000000531 .LASF104
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2832   .debug_str:0000000000000590 .LASF105
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2846   .debug_str:000000000000064a .LASF106
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2854   .debug_str:0000000000000677 .LASF107
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2838   .debug_str:00000000000005a4 .LASF108
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2702   .debug_str:0000000000000338 .LASF109
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2876   .debug_str:00000000000006d9 .LASF110
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2660   .debug_str:0000000000000271 .LASF111
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2786   .debug_str:00000000000004c4 .LASF112
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2880   .debug_str:00000000000006ef .LASF113
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2790   .debug_str:00000000000004d8 .LASF114
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2886   .debug_str:0000000000000703 .LASF115
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2590   .debug_str:0000000000000131 .LASF116
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2864   .debug_str:00000000000006a2 .LASF117
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2700   .debug_str:000000000000032c .LASF118
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2850   .debug_str:0000000000000657 .LASF119
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2642   .debug_str:0000000000000226 .LASF120
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2584   .debug_str:000000000000010a .LASF121
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2640   .debug_str:0000000000000215 .LASF122
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2568   .debug_str:0000000000000062 .LASF123
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2570   .debug_str:0000000000000071 .LASF124
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2764   .debug_str:0000000000000462 .LASF125
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2734   .debug_str:00000000000003bc .LASF126
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2726   .debug_str:0000000000000399 .LASF127
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2872   .debug_str:00000000000006c6 .LASF128
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2580   .debug_str:00000000000000f9 .LASF173
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2816   .debug_str:000000000000054d .LASF129
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2852   .debug_str:0000000000000664 .LASF130
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2634   .debug_str:00000000000001f8 .LASF131
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2782   .debug_str:00000000000004b1 .LASF132
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2748   .debug_str:0000000000000412 .LASF133
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2680   .debug_str:00000000000002cd .LASF134
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2868   .debug_str:00000000000006b6 .LASF135
+GAS LISTING C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s 			page 6
+
+
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2896   .debug_str:0000000000000733 .LASF136
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2688   .debug_str:00000000000002f6 .LASF137
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2746   .debug_str:000000000000040c .LASF138
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2694   .debug_str:000000000000030a .LASF139
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2648   .debug_str:0000000000000241 .LASF140
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2556   .debug_str:0000000000000032 .LASF141
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2552   .debug_str:0000000000000022 .LASF142
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2708   .debug_str:0000000000000353 .LASF143
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2728   .debug_str:00000000000003a2 .LASF144
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2732   .debug_str:00000000000003b5 .LASF145
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2830   .debug_str:0000000000000589 .LASF146
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2882   .debug_str:00000000000006f4 .LASF147
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2720   .debug_str:000000000000037f .LASF148
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2752   .debug_str:0000000000000423 .LASF149
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2560   .debug_str:0000000000000044 .LASF150
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2588   .debug_str:0000000000000129 .LASF151
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2594   .debug_str:0000000000000148 .LASF152
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2562   .debug_str:000000000000004e .LASF153
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2762   .debug_str:000000000000045b .LASF154
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2840   .debug_str:00000000000005b1 .LASF155
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2756   .debug_str:000000000000043f .LASF156
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2690   .debug_str:00000000000002fc .LASF157
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2564   .debug_str:0000000000000055 .LASF158
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2884   .debug_str:00000000000006fb .LASF159
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2718   .debug_str:0000000000000377 .LASF160
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2820   .debug_str:0000000000000561 .LASF161
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2668   .debug_str:0000000000000298 .LASF162
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2892   .debug_str:0000000000000720 .LASF163
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2670   .debug_str:00000000000002a2 .LASF164
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2788   .debug_str:00000000000004cf .LASF165
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2620   .debug_str:00000000000001bd .LASF166
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2772   .debug_str:0000000000000486 .LASF167
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2574   .debug_str:0000000000000099 .LASF168
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2826   .debug_str:0000000000000576 .LASF169
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2628   .debug_str:00000000000001dd .LASF174
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:14     .text._fstat:0000000000000000 .LFB1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:60     .text._fstat:0000000000000022 .LFE1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2464   .debug_loc:0000000000000000 .LLST0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2487   .debug_loc:0000000000000038 .LLST1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2501   .debug_loc:0000000000000059 .LLST2
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:30     .text._fstat:000000000000000e .LVL1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2582   .debug_str:0000000000000104 .LASF175
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:2714   .debug_str:0000000000000368 .LASF176
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:22     .text._fstat:0000000000000002 .LCFI0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:48     .text._fstat:000000000000001c .LCFI1
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:54     .text._fstat:000000000000001e .LCFI2
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:18     .text._fstat:0000000000000000 .LVL0
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:50     .text._fstat:000000000000001c .LVL2
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:52     .text._fstat:000000000000001e .LVL3
+C:\Users\Tim\AppData\Local\Temp\cc1YgtzS.s:77     .debug_info:0000000000000000 .Ldebug_info0
+
+UNDEFINED SYMBOLS
+isatty
